@@ -1,0 +1,1 @@
+Simple React app. Set REACT_APP_API_URL if backend is not on localhost:5000
